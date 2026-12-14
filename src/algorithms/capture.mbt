@@ -33,7 +33,7 @@ struct Capture(Array[DiffOp]) derive(Default)
 ///
 /// @return New Capture instance ready to collect operations
 pub fn Capture::new() -> Capture {
-  Capture::default()
+  Default::default()
 }
 
 ///|
